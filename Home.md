@@ -123,11 +123,11 @@ cat /var/jenkins_home/secrets/initialAdminPassword
 # 값을 복사해서 웹에 붙여넣고 continue 클릭
 ```
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/467e5274-a56f-463c-8c44-7868c828b3d3/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/467e5274-a56f-463c-8c44-7868c828b3d3/Untitled.png)
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e235b0c1-92aa-4b1b-8355-e0e9bb6afcf6/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e235b0c1-92aa-4b1b-8355-e0e9bb6afcf6/Untitled.png)
 
 왼쪽 클릭 5~10분 정도 소요
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/61cdd09a-4c82-40d8-83d8-312b2e0bfc70/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/61cdd09a-4c82-40d8-83d8-312b2e0bfc70/Untitled.png)
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7b309473-9e6f-4339-9a86-4e7cd1056555/Untitled_(1).png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7b309473-9e6f-4339-9a86-4e7cd1056555/Untitled_(1).png)
 
 ### Jenkins 컨테이너 안에 도커 설치하기
 
