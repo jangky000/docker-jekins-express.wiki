@@ -159,3 +159,71 @@ exit
 [https://goddaehee.tistory.com/260](https://goddaehee.tistory.com/260)
 
 [https://goddaehee.tistory.com/258](https://goddaehee.tistory.com/258)
+
+> 1.jenkins 설정
+
+### **▶ 발급한 toekns 정보를 이용하여 jenkins와 github을 연동해 보자.**
+
+- Jenkins 관리 > 시스템 설정 클릭
+
+![https://blog.kakaocdn.net/dn/lsLyF/btqET6Bymv2/29kRoKkXauNq2RgSjply00/img.png](https://blog.kakaocdn.net/dn/lsLyF/btqET6Bymv2/29kRoKkXauNq2RgSjply00/img.png)
+
+- 하단으로 이동 하여 Github 관련 설정 > 원하는 Name 지정 > Add 클릭
+
+![https://blog.kakaocdn.net/dn/cFW2lm/btqETXSrCTi/xFKhEP2DExTXxjCwWJgvlK/img.png](https://blog.kakaocdn.net/dn/cFW2lm/btqETXSrCTi/xFKhEP2DExTXxjCwWJgvlK/img.png)
+
+- Domain : Global credentials (unrestricted) 선택
+
+- Kind : Secret text 선택
+
+- Secret : 위에서 생성한 토큰 입력
+
+- ID : 본인이 지정하는 식별자(ID) 입력
+
+![https://blog.kakaocdn.net/dn/sGbno/btqEUp1UnzG/66wwzVdEAKk6kacTtwfFd1/img.png](https://blog.kakaocdn.net/dn/sGbno/btqEUp1UnzG/66wwzVdEAKk6kacTtwfFd1/img.png)
+
+- Test connection 클릭시 정상 연동 확인
+
+![https://blog.kakaocdn.net/dn/bGxP5H/btqEVY98sHN/UWpEvitVeTAppDjbJdPEy0/img.png](https://blog.kakaocdn.net/dn/bGxP5H/btqEVY98sHN/UWpEvitVeTAppDjbJdPEy0/img.png)
+
+### **▶ 신규 Item 생성**
+
+- New Item(새로운 Item 클릭)
+
+![https://blog.kakaocdn.net/dn/yMG9Y/btqEVJlmJno/5gFScqqKCGJClkPFtqDJpK/img.png](https://blog.kakaocdn.net/dn/yMG9Y/btqEVJlmJno/5gFScqqKCGJClkPFtqDJpK/img.png)
+
+- 원하는 Project명 입력 > Freestyle project 클릭
+
+![https://blog.kakaocdn.net/dn/dtge1i/btqEWswoK1E/yjCRuNVLCy3eo1kGyoCJ5K/img.png](https://blog.kakaocdn.net/dn/dtge1i/btqEWswoK1E/yjCRuNVLCy3eo1kGyoCJ5K/img.png)
+
+- General > Github project > Project url > 본인의 github project URL 입력
+
+![https://blog.kakaocdn.net/dn/r5l1s/btqEVI7Pcfw/z6ASufIjCmFQZRqtyBsKcK/img.png](https://blog.kakaocdn.net/dn/r5l1s/btqEVI7Pcfw/z6ASufIjCmFQZRqtyBsKcK/img.png)
+
+- 소스코드관리 > Git 클릭 > Repository URL 입력 > Credentials (위에서 만든 Credential 선택) > Branch 정보 입력
+
+![https://blog.kakaocdn.net/dn/OenXw/btqET6apB0U/K6TPmb1kraKn4MyfTJWQhK/img.png](https://blog.kakaocdn.net/dn/OenXw/btqET6apB0U/K6TPmb1kraKn4MyfTJWQhK/img.png)
+
+출처:
+
+[https://goddaehee.tistory.com/258](https://goddaehee.tistory.com/258)
+
+[갓대희의 작은공간]
+
+### **▶ 2. Jenkins 설정**
+
+- 신규 Item을 생성하거나, 이전 포스팅에서 생성하였던 Github과 연동 되어있는 Item 설정 페이지로 이동.
+
+![https://blog.kakaocdn.net/dn/zQDGq/btqFAe6iqac/x4MrHOuvqWaD6kE6reHbKk/img.png](https://blog.kakaocdn.net/dn/zQDGq/btqFAe6iqac/x4MrHOuvqWaD6kE6reHbKk/img.png)
+
+- 빌드 유발 탭 이동 >> GitHub hook trigger for GITScm polling 체크
+
+![https://blog.kakaocdn.net/dn/dIStun/btqFzGvr3kf/KxxA5arhfEVhNZBJrk7vl1/img.png](https://blog.kakaocdn.net/dn/dIStun/btqFzGvr3kf/KxxA5arhfEVhNZBJrk7vl1/img.png)
+
+모든 설정이 완료 되었다면, 이후 설정한 Branch에 Push를 하였을때, 자동으로 jenkins 빌드가 유발되는 것을 볼 수 있다.
+
+출처:
+
+[https://goddaehee.tistory.com/260](https://goddaehee.tistory.com/260)
+
+[갓대희의 작은공간]
